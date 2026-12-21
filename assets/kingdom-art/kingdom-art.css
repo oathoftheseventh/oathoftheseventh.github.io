@@ -1,0 +1,4 @@
+/* Kingdom artwork. Each rule is scoped to a specific page and asset. */
+@media (forced-colors: active) {
+  body[data-kingdom] .entries > .entry { background-image: none !important; text-shadow: none !important; }
+}

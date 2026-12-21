@@ -1,0 +1,38 @@
+/* Historical records — local to the featured link and the eight ages. */
+.age-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 32px;
+  max-width: 825px;
+  padding: 18px 0 20px;
+  margin-top: 25px;
+  border-block: 1px solid #aa885f77;
+  color: #ead3ac;
+}
+.age-feature h3 { font-size: clamp(25px, 2.7vw, 36px); margin: 0; }
+.age-feature p { color: #d6d1c7; font-size: 14px; margin: 0; max-width: 62ch; }
+.age-feature .read-record { grid-area: 1 / 2 / 3; font-size: 12px; letter-spacing: .08em; color: #ebc88c; }
+.age-feature:is(:hover,:focus-visible) h3 { color: #fff3de; }
+.ages { max-width: 940px; margin: clamp(42px, 5vw, 72px) auto 0; overflow-wrap: break-word; }
+.ages h1 { text-wrap: balance; }
+.ages .eyebrow, .age-number, .age-back { color: #c9ae7f; }
+.ages .age-lead { font: italic clamp(21px, 2vw, 27px)/1.55 var(--serif); max-width: 54ch; color: #d9c8ab; }
+.ages img { display: block; width: 100%; height: auto; margin: 34px 0; }
+.ages .age-preface, .ages section p { max-width: 72ch; color: #cec7bc; line-height: 1.86; font-size: clamp(15px, 1.25vw, 17px); }
+.age-toc { list-style: none; margin: 32px 0 6px; padding: 18px 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; border-block: 1px solid var(--line); }
+.age-toc a { display: flex; align-items: baseline; font: 18px/1.45 var(--serif); padding: 10px 0; }
+.age-toc .age-number { min-width: 42px; font: 11px/1.35 Arial,sans-serif; letter-spacing: .1em; }
+.ages section { display: grid; grid-template-columns: minmax(70px,12%) minmax(0,1fr); gap: 1rem; padding-block: clamp(30px,5vw,55px); border-bottom: 1px solid var(--line); }
+.ages section:target h2 { color: #ecc788; }
+.ages section .age-number { font: 30px/1.35 var(--serif); }
+.ages section h2 { font-size: clamp(28px,3.4vw,39px); margin-bottom: 20px; text-wrap: balance; }
+.ages section p:last-child { margin-bottom: 0; }
+.age-back { display: inline-block; margin-top: 22px; padding: 10px 0; }
+@media(max-width:700px){
+  .age-feature,.age-toc,.ages section { grid-template-columns: 1fr; }
+  .age-feature .read-record { grid-area: auto; margin-top: 4px; }
+  .ages section { gap: 10px; }
+  .ages section .age-number { font-size: 20px; }
+}
+@media(prefers-reduced-motion:reduce){ html:has(.ages) { scroll-behavior: auto; } }

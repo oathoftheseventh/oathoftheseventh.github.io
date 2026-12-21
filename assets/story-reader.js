@@ -18,6 +18,12 @@
       option.textContent = tr ? option.dataset.tr : option.dataset.en;
     }
     const filters = Array.from(form.querySelectorAll('select'));
+    const record = document.querySelector('[data-age-record]');
+    if (record) {
+      const era = filters.find(field => field.name === 'era')?.value;
+      const anchor = era && record.dataset.era.split(' ').includes(era) ? '#' + era : '';
+      record.setAttribute('href', 'archive/ages.html' + anchor);
+    }
     let count = 0;
     for (const row of rows) {
       row.hidden = !filters.every(field => !field.value || (row.dataset[field.name] || '').split(' ').includes(field.value));

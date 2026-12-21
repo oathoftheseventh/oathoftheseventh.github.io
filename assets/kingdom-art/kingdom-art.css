@@ -2,3 +2,12 @@
 @media (forced-colors: active) {
   body[data-kingdom] .entries > .entry { background-image: none !important; text-shadow: none !important; }
 }
+
+
+/* nymora */
+body[data-kingdom="nymora"][data-section="index"] .visual { background: url("nymora-hero.webp") center 48% / cover no-repeat; }
+body[data-kingdom="nymora"][data-section="index"] .visual > * { visibility: hidden; }
+body[data-kingdom="nymora"][data-section="overview"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("nymora-overview.webp") center center / cover no-repeat; }
+body[data-kingdom="nymora"][data-section="overview"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="nymora"][data-section="land-people"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("nymora-land-people.webp") center center / cover no-repeat; }
+body[data-kingdom="nymora"][data-section="land-people"] figure.equira-reading-art > img { display: none; }

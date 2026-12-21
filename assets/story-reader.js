@@ -13,6 +13,10 @@
     const title = document.querySelector('.story-reader h1');
     if (title) document.title = title.querySelector(tr ? '.story-tr' : '.story-en').textContent + ' — Avaris';
     if (!form) return;
+    for (const option of form.querySelectorAll('option[data-tr]')) {
+      if (!option.dataset.en) option.dataset.en = option.textContent;
+      option.textContent = tr ? option.dataset.tr : option.dataset.en;
+    }
     const filters = Array.from(form.querySelectorAll('select'));
     let count = 0;
     for (const row of rows) {

@@ -1,0 +1,18 @@
+/* Story pages use the site's root language, even before the first script runs. */
+html:not([lang=tr]) .story-tr,html[lang=tr] .story-en,.story-list [hidden]{display:none!important}
+.story-reader{max-width:920px;margin:auto}
+.story-reader .page-intro{padding:48px 0 16px}
+.story-reader h1{font-size:clamp(35px,5vw,66px);text-wrap:balance;overflow-wrap:anywhere}
+.story-reader img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.story-prose{margin:clamp(30px,5vw,62px) auto 40px;max-width:680px}
+.story-prose p{font:clamp(18px,1.8vw,21px)/1.8 var(--serif);color:var(--ink);margin:0 0 1.05em}
+.story-prose p:first-child:first-letter{color:#dec294;font-size:1.6em;line-height:1}
+.story-list{border-top:1px solid var(--line)}
+.story-list>a{display:grid;grid-template-columns:minmax(130px,23%) 1fr auto;align-items:center;gap:20px;padding:24px 16px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.story-list>a:hover,.story-list>a:focus-visible{color:#e7cea0;background:#2b2620}
+.story-list h2{font-size:clamp(22px,2.2vw,32px);margin:0}
+.story-list .eyebrow{letter-spacing:.15em;line-height:1.65;color:#c6ac81}
+.story-list .story-context{font-size:12px;display:block;color:#bbb3a7;margin-top:5px}
+.story-filters{display:flex;align-items:end;gap:20px;flex-wrap:wrap;border-block:1px solid var(--line);padding:22px 0}
+.story-filters label{flex:1 1 175px;min-width:0;font-size:11px;color:#d1b78c}
+@media(max-width:680px){.story-list>a{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:22px 4px}.story-list .eyebrow{grid-column:1/-1}.story-filters label{flex-basis:100%}}

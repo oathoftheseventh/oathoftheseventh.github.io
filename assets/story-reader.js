@@ -1,5 +1,6 @@
 (() => {
   const form = document.querySelector('.story-filters');
+  const art = document.querySelector('.story-reader img[data-alt-tr]');
   const title = document.querySelector('.story-reader h1');
   const rows = Array.from(document.querySelectorAll('.story-list > a'));
   const fields = form ? Array.from(form.querySelectorAll('select')) : [];
@@ -47,6 +48,7 @@
 
   function render() {
     const tr = document.documentElement.lang === 'tr';
+    if (art) art.alt = tr ? art.dataset.altTr : art.dataset.altEn;
     if (title) document.title = title.querySelector(tr ? '.story-tr' : '.story-en').textContent + ' — Avaris';
     if (!form) return;
     for (const option of options) option.textContent = tr ? option.dataset.tr : option.dataset.en;

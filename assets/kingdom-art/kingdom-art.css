@@ -11,3 +11,36 @@ body[data-kingdom="nymora"][data-section="overview"] figure.equira-reading-art {
 body[data-kingdom="nymora"][data-section="overview"] figure.equira-reading-art > img { display: none; }
 body[data-kingdom="nymora"][data-section="land-people"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("nymora-land-people.webp") center center / cover no-repeat; }
 body[data-kingdom="nymora"][data-section="land-people"] figure.equira-reading-art > img { display: none; }
+
+body[data-kingdom="drakvar"][data-section="index"] .visual { background: url("drakvar-hero.webp") center 48% / cover no-repeat; }
+body[data-kingdom="drakvar"][data-section="index"] .visual > * { visibility: hidden; }
+body[data-kingdom="drakvar"][data-section="overview"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("drakvar-overview.webp") center center / cover no-repeat; }
+body[data-kingdom="drakvar"][data-section="overview"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="drakvar"][data-section="land-people"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("drakvar-land-people.webp") center center / cover no-repeat; }
+body[data-kingdom="drakvar"][data-section="land-people"] figure.equira-reading-art > img { display: none; }
+
+body[data-kingdom="veritasa"][data-section="index"] .visual { background: url("veritasa-hero.webp") center 48% / cover no-repeat; }
+body[data-kingdom="veritasa"][data-section="index"] .visual > * { visibility: hidden; }
+body[data-kingdom="veritasa"][data-section="overview"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("veritasa-overview.webp") left center / cover no-repeat; }
+body[data-kingdom="veritasa"][data-section="overview"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="veritasa"][data-section="land-people"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("veritasa-land-people.webp") center center / cover no-repeat; }
+body[data-kingdom="veritasa"][data-section="land-people"] figure.equira-reading-art > img { display: none; }
+
+body[data-kingdom="armonia"][data-section="index"] .visual { background: url("armonia-hero.webp") center 48% / cover no-repeat; }
+body[data-kingdom="armonia"][data-section="index"] .visual > * { visibility: hidden; }
+body[data-kingdom="armonia"][data-section="overview"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("armonia-overview.webp") center center / cover no-repeat; }
+body[data-kingdom="armonia"][data-section="overview"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="armonia"][data-section="land-people"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("armonia-land-people.webp") center center / cover no-repeat; }
+body[data-kingdom="armonia"][data-section="land-people"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="equira"][data-section="culture"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("equira-culture.webp") center center / cover no-repeat; }
+body[data-kingdom="equira"][data-section="culture"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="equira"][data-section="academy"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("equira-academy.webp") center center / cover no-repeat; }
+body[data-kingdom="equira"][data-section="academy"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="equira"][data-section="faith"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("equira-faith.webp") center center / cover no-repeat; }
+body[data-kingdom="equira"][data-section="faith"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="nymora"][data-section="culture"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("nymora-culture.webp") center center / cover no-repeat; }
+body[data-kingdom="nymora"][data-section="culture"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="nymora"][data-section="academy"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("nymora-academy.webp") center center / cover no-repeat; }
+body[data-kingdom="nymora"][data-section="academy"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="nymora"][data-section="faith"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("nymora-faith.webp") center center / cover no-repeat; }
+body[data-kingdom="nymora"][data-section="faith"] figure.equira-reading-art > img { display: none; }

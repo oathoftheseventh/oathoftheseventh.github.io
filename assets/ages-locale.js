@@ -5,16 +5,16 @@ Object.assign(window.AvarisLocale.messages, {
     "tr": "Avaris’in Sekiz Çağı"
   },
   "ages.teaser": {
-    "en": "When the goddesses rose into the sky, who made the first decision on earth? Follow the turning points that gave eight ages their names.",
-    "tr": "Tanrıçalar göğe yükseldiğinde yeryüzündeki ilk kararı kim verdi? Sekiz çağa adını veren dönüm noktalarının izini sür."
+    "en": "How did the seven sisters come to part ways in the world they made together? A history of the eight ages, from the creation of Avaris to the days beyond the Drakvar knight’s journey.",
+    "tr": "Yedi kız kardeşin bir arada yarattığı dünyada yolları nasıl ayrıldı? Avaris’in yaratılışından Drakvarlı şövalyenin yolculuğunun sonrasına uzanan sekiz çağın kaydı."
   },
   "ages.intro": {
-    "en": "We know how to mark the end of a day. The sun slips behind a mountain and the lamps come out. How do we tell when an age has ended?",
-    "tr": "Bir günün ne zaman bittiğini biliriz. Güneş dağın ardına çekilir, kandiller yakılır. Peki, bir çağın bittiğini nasıl anlarız?"
+    "en": "There was a time in Avaris when you could speak to a goddess without lifting your eyes to the heavens. All seven sisters once walked the earth.",
+    "tr": "Avaris’in ilk çağında bir tanrıçaya seslenmek için başını göğe kaldırman gerekmezdi. Bir zamanlar yedi kız kardeş de yeryüzünde yürüdü."
   },
   "ages.preface": {
-    "en": "Sometimes a question once put to a goddess falls to a council. Sometimes a child inherits a crown and, with it, a war begun before anyone in the room was born. Look closely at the eight ages of Avaris and you will find moments like these, when something that once seemed certain became a question for the next generation.",
-    "tr": "Bazen bir tanrıçaya sorulan soruyu ertesi sabah bir konseyin cevaplaması gerekir. Bazen bir çocuğa tacıyla birlikte, o odadakilerin hiçbiri henüz doğmamışken başlamış bir savaş kalır. Avaris’in sekiz çağına yakından baktığınızda böyle anlarla karşılaşırsınız. Bir kuşağın emin olduğu bir şey, kendisinden sonra gelenler için bir soruya dönüşmüştür."
+    "en": "The historians of the seven kingdoms seldom agree on the precise day one age gave way to another. On the day a fortress declared a war over, a village on the far side of the mountain might still be mustering troops. This record traces the changes that marked each age in the lives of the people of Avaris.",
+    "tr": "Yedi krallığın tarihçileri, bir çağın ne zaman bitip diğerinin ne zaman başladığı konusunda her zaman anlaşamaz. Bir kalede savaşın bittiği gün, dağın öbür yamacında hâlâ asker toplanıyor olabilir. Bu kayıtta çağları birbirinden ayıran, her birinin ardından Avaris halklarının hayatında neyin değiştiğidir."
   },
   "ages.doc": {
     "en": "The Eight Ages of Avaris — Historical Records",
@@ -33,96 +33,96 @@ Object.assign(window.AvarisLocale.messages, {
     "en": "Age of the First Breath"
   },
   "ages.first-breath.0": {
-    "tr": "Avaris’in ilk sabahını hangi krallığın karşıladığını soran bir çocuğa ne cevap verilir? Henüz hiçbir dağın ardında başka bir halkın toprağı başlamıyordu. Nehirlerin geçmek için izin isteyeceği bir sınır, göğün ilk ışığını kendine ait sayacak bir taç yoktu.",
-    "en": "What answer can you give a child who asks which kingdom saw the first morning of Avaris? In those days, the far side of a mountain had yet to become another people’s land. No river needed leave to cross a border. No crown could lay claim to the first light in the sky."
+    "en": "The creation epic of Avaris begins with seven sisters. Each gave the world something of her own power. As waves broke on the shores, shoots broke through the earth and one creature was born as another died, the world settled into the rhythms of life.",
+    "tr": "Yaratılış Destanı, Avaris’in hikâyesini yedi kız kardeşle başlatır. Her biri kendi kudretinden bir parçayı dünyaya kattı. Suların kıyıya vurduğu, ilk filizlerin toprağı yardığı, bir canlının doğup bir başkasının öldüğü o ilk zamanlarda dünya kendi döngüsüne kavuştu."
   },
   "ages.first-breath.1": {
-    "tr": "Yedi kız kardeşin her biri kendi yaradılışından bir parçayı dünyaya bıraktı. Avaris’in o ilk nefesi, birbirinden bunca farklı kudretin aynı anda var olabildiği anın hatırasıdır. Bugün yedi krallığın yaratılış anlatıları ne kadar ayrı yollara saparsa sapsın, hepsinin dönüp geldiği yer aynı göğün altıdır.",
-    "en": "Each of the seven sisters left something of her own nature in the world. In that first breath of Avaris we remember the instant when powers so different from one another could exist together. However far the creation stories of the seven kingdoms have wandered since, they all lead back to that stretch of undivided sky."
+    "en": "The first communities settled close to water, fertile land and one another. The same valleys and rivers appear in the oldest tales that the seven kingdoms now claim as their own. No border yet ran between the people who shared them.",
+    "tr": "İlk topluluklar suya, toprağa ve birbirlerine yakın yerlerde yaşadılar. Bugün yedi krallığın ayrı ayrı sahiplendiği en eski masallarda aynı vadilere, aynı nehirlere rastlanması bundandır. Henüz o vadileri paylaşan halkların arasından bir sınır geçmiyordu."
   },
   "ages.seven-thrones": {
     "tr": "Yedi Taht Çağı",
     "en": "Age of the Seven Thrones"
   },
   "ages.seven-thrones.0": {
-    "tr": "Bir zamanlar, bugün Nora’nın tapınağında nasıl dile getireceğinizi bilemediğiniz bir soruyu ona yürürken sorabilirdiniz. Belki de bir kıyı boyunca hiç konuşmadan yan yana yürür, sormaya cesaret ettiğinizde geride bıraktığınız ayak izlerini dalgaların çoktan sildiğini görürdünüz.",
-    "en": "Once, a question you might struggle to put into words in Nora’s temple today could have been asked of Nora herself on a walk. Perhaps you would have walked the shore together in silence for so long that, by the time you found the courage, the waves had washed away the whole trail of your footprints."
+    "en": "The goddesses came to live among the peoples of Avaris, each leading a people of her own. On the shores that would become Nymora, those who watched the sky with Nora passed on her words as they taught their children the positions of the stars.",
+    "tr": "Tanrıçalar, yeryüzünde yaşayan halkların arasına katıldılar. Her biri önderliğini üstlendiği halkla birlikte yaşadı. Bir gün Nymora adını alacak kıyılarda Nora’yla birlikte göğü izleyenler, çocuklarına yıldızların yerlerini öğretirken onun sözlerini de aktardılar."
   },
   "ages.seven-thrones.1": {
-    "tr": "Tanrıçalar halklarının arasında yaşadı, onlara önderlik etti. İnsanlar onlardan öğrendiklerini çocuklarına aktardıkça kuşaklar boyunca sürecek gelenekler kök saldı. Bir krallığın ötekinden ayrılan sesini ilk kez burada duyarız. Aynı göğü seyreden iki insandan biri yıldızlara bakarak eve dönecek yolu bulurken diğeri, kaybettiği birinin ruhunun yolunu bulmuş olmasını diledi.",
-    "en": "The goddesses lived among their peoples and led them. As people taught their children what the sisters had taught them, customs took root that would last for generations. Here the kingdoms first begin to sound different. Of two people looking up at the same sky, one read the stars to find a way home. The other hoped that a soul they had lost had found its way."
+    "en": "Over generations, the children of a common creation built seven distinct kingdoms. Many customs still observed in those kingdoms date back to a time when the goddesses were close enough to be asked for advice in person.",
+    "tr": "Böylece aynı yaratılışın çocukları, kuşaklar içinde birbirinden farklı yedi krallık kurdu. Krallıkların bugün de sürdürdükleri pek çok geleneğin kökeni, tanrıçaların kendilerine danışılacak kadar yakında olduğu bu çağa dayanır."
   },
   "ages.broken-harmony": {
     "tr": "Kırık Ahenk Çağı",
     "en": "Age of the Broken Harmony"
   },
   "ages.broken-harmony.0": {
-    "tr": "Kira’nın yol açtığı ilk yıkımın ardından, bir zamanlar yan yana mutlu olmuş yedi kız kardeşi hatırlamak bile güçleşti. Bir evin enkazından sevdiği birinin eşyasını çıkaran insana, o evin yerinde başka nelerin yükselebileceğini anlatmak için ne kadar beklemek gerekir?",
-    "en": "After the first destruction Kira brought about, it grew difficult even to remember the seven sisters happy together. How long should you wait before telling someone who has just pulled a loved one’s belongings from the ruins of a house what else might rise there?"
+    "en": "Kira believed that destruction was necessary for the world to renew itself. The first great devastation she brought about shook the order the seven sisters had built together. The goddesses who had stood together at creation were divided over how to preserve their world.",
+    "tr": "Kira, dünyanın yenilenebilmesi için yıkımı gerekli gördü. Onun yol açtığı ilk büyük yıkımla birlikte yedi kız kardeşin bir arada kurduğu düzen sarsıldı. Yaratılışta yan yana duran tanrıçalar, yarattıkları dünyayı nasıl koruyacakları konusunda ayrılığa düştüler."
   },
   "ages.broken-harmony.1": {
-    "tr": "Kira’nın yenilenme dediği yerde başkaları, bir daha sahip olamayacakları şeylerin adını sayıyordu. O günlerden sonra bir tanrıçanın iradesiyle dünyanın iyiliğini birbirinden ayrı düşünmek mümkün oldu. Bu kuşku, yıkılan yerler yeniden yaşanır hâle geldikten çok sonra da insanların arasında kaldı.",
-    "en": "Where Kira spoke of renewal, others were naming, one by one, the things they could never have again. From then on it was possible to wonder whether a goddess’s will and the good of the world might part ways. That doubt lived among people long after the places laid waste could once again be called home."
+    "en": "Accounts of the aftermath explain how the age came by its name. In Ignivar some debated why change had seemed inevitable. Elsewhere, others listed the names of those who had lost their homes. Both were writing about the same event. Never before had there been such a gulf between a goddess’s hopes for Avaris and the wishes of its people.",
+    "tr": "Bu çağın adı, yıkımın ardından geriye kalan anlatılarda anlamını bulur. Ignivar’da değişimin neden kaçınılmaz görüldüğünü tartışanlar da evlerini kaybedenlerin adlarını kayda geçirenler de aynı olayı anlatır. İlk kez, bir tanrıçanın Avaris için dilediğiyle halkının kendisi için dilediği arasındaki uçurum bu kadar büyümüştü."
   },
   "ages.legacy": {
     "tr": "Miras Çağı",
     "en": "Age of Legacy"
   },
   "ages.legacy.0": {
-    "tr": "Tanrıçalar gökteki dengeyi korumak üzere yükseldiklerinde, yeryüzünde karar verilmesi gereken ilk küçük mesele neydi acaba? Bir yolun nereden geçeceği mi? Suyun kimin tarlasına önce ulaşacağı mı? Yoksa herkesin bir başkasının üstlenmesini beklediği, eskiden bir tanrıçaya danışabildikleri daha ağır bir sorumluluk mu?",
-    "en": "When the goddesses ascended to keep the balance in the heavens, what was the first small matter left to settle on earth? The course of a road? Whose field would receive water first? Or some heavier responsibility everyone hoped a neighbour would take on, the kind they could once have carried to a goddess?"
+    "en": "After the first devastation the goddesses left the earth to maintain the balance in the heavens. Their peoples continued to call on them in prayer. Come morning, the work of settling disputes, rebuilding cities and making peace with neighbours fell to the people themselves.",
+    "tr": "İlk yıkımın ardından tanrıçalar gökteki dengeyi korumak üzere yeryüzünden ayrıldılar. Halkları dualarında onlara seslenmeye devam etti. Ne var ki ertesi sabah, önlerine gelen anlaşmazlıkları çözecek, kentlerini onaracak ve birbirleriyle barış yapacak olanlar artık kendileriydi."
   },
   "ages.legacy.1": {
-    "tr": "Yedi halk kendi kendini yönetirken yedi emanetin de el değiştirmesi gerekti. Her kuşak, kendisine bırakılanı bir sonrakine nasıl aktaracağına karar verdi. Bir öğüdün iki ayrı evde başka türlü hatırlanması için aradan bir insan ömrünün geçmesi yetiyordu.",
-    "en": "As the seven peoples governed themselves, the seven relics had to pass into new hands. Each generation decided how to carry its inheritance forward. A single lifetime was enough for one piece of counsel to be remembered differently in two homes."
+    "en": "The peoples of Avaris took charge of the seven relics and began passing the teachings of the goddesses on to new generations. In time even two people who had heard the same counsel from a goddess could remember it differently. Those differences helped shape the laws and customs of the kingdoms.",
+    "tr": "Yedi emanetin korunması ve tanrıçaların öğretilerinin sonraki kuşaklara aktarılması bu çağda halkların sorumluluğuna geçti. Bir süre sonra aynı öğüdü yıllar önce bizzat işitmiş iki kişinin bile onu başka türlü hatırladığı görüldü. Krallıkların kendi yasalarını ve geleneklerini oluşturmasında bu yorum ayrılıklarının da payı vardı."
   },
   "ages.crowns": {
     "tr": "Taçlar Çağı",
     "en": "Age of Crowns"
   },
   "ages.crowns.0": {
-    "tr": "Bir çocuğa, ailesinin yüzyıllardır koruduğu bir emaneti günün birinde kendisinin de koruyacağı söylenir. Aynı çocuğa bir gün, o emaneti taşıdığı için sözünün başkalarınınkinden ağır geleceği de söylenirse, büyüdüğünde bu iki cümleden hangisini hatırlayacaktır?",
-    "en": "A child is told that one day they too will guard a relic their family has kept safe for centuries. Suppose someone also tells that child that, as its keeper, their word will carry more weight than a neighbour’s. Which of the two sentences will they remember when they grow up?"
+    "en": "Rule over the seven kingdoms began to pass from one generation to the next within royal families. Along with a throne, an heir inherited the promises, friendships and enmities of the previous reign.",
+    "tr": "Yedi krallıkta yönetim kuşaktan kuşağa hükümdar aileleri içinde aktarılmaya başladı. Tahtla birlikte bir önceki hükümdarın verdiği sözler, kurduğu dostluklar ve ardında bıraktığı düşmanlıklar da miras kalıyordu."
   },
   "ages.crowns.1": {
-    "tr": "Taçlar Çağı’nda kralların ve kraliçelerin hükmü, yedi krallığın birbirleriyle kurduğu ilişkinin içine kadar uzandı. Bir hükümdarın başka bir hükümdara verdiği söz, ikisini de ömründe görmeyecek insanların hangi yollardan geçebileceğini, kimlerle alışveriş edebileceğini, bir gün kime karşı silah taşıyacağını belirleyebiliyordu.",
-    "en": "In the Age of Crowns, the authority of kings and queens reached deep into the ties between the seven kingdoms. A promise one sovereign made to another could decide which roads people who would never see either of them might travel, whom they could trade with and against whom they might one day bear arms."
+    "en": "A treaty sealed at court could determine who was allowed to launch ships in a distant port. A change of ruler could close a road a merchant had used for years or put families on opposite sides of a pass in opposing armies. By the Age of Crowns, the fortunes of the kingdoms had become inseparable.",
+    "tr": "Bir sarayda mühürlenen anlaşma, çok uzaklardaki bir limanda kimlerin gemi indirebileceğini belirliyordu. Taht değiştiğinde bir tüccarın yıllardır kullandığı yol kapanabiliyor, aynı geçidin iki yanında yaşayan aileler kendilerini ayrı orduların saflarında bulabiliyordu. Taçlar Çağı’nda krallıkların kaderi birbirine böylesine bağlandı."
   },
   "ages.ashes": {
     "tr": "Küller Çağı",
     "en": "Age of Ashes"
   },
   "ages.ashes.0": {
-    "tr": "Üç Yüz Yıl Savaşları’nı bir solukta söyleyebiliyoruz. Oysa o tek soluğun içine bir insanın doğup büyümesi, kendi çocuğunu büyütmesi, yaşlanıp ölmesi defalarca sığar. Bir ailenin en yaşlı üyesinin bile barışın nasıl bir şey olduğunu ancak kendisine anlatıldığı kadarıyla bildiği zamanlar düşünün.",
-    "en": "We can say the name of the Three Hundred Years’ War in a single breath. Yet there is room in that breath, many times over, for someone to be born, grow up, raise a child of their own, grow old and die. Imagine a household in which even the eldest knew peace only from stories."
+    "en": "During the Three Hundred Years’ War, entire generations grew up and grew old without ever knowing peace. Armies took over the roads that had once joined the kingdoms. Families driven from their fields raised their children on stories of the places they hoped to return to one day.",
+    "tr": "Üç Yüz Yıl Savaşları boyunca doğup büyüyen kuşakların pek çoğu barış içinde yaşamanın nasıl bir şey olduğunu hiç öğrenemedi. Bir zamanlar krallıkları birbirine bağlayan yollar orduların eline geçti. Tarlalarını terk edenler, çocuklarını bir gün geri dönmeyi umdukları yerlerin hikâyeleriyle büyüttüler."
   },
   "ages.ashes.1": {
-    "tr": "Küller Çağı’nın izini sürerken Drakvar’da bir surun onarılmış yüzüne, Equira’da bir tüccarın aylarca boş kalmış defterine bakarız. Savaşın bir yerde bittiği gün, başka bir yerde hâlâ eve dönmek için yolun açılmasını bekleyenler vardı. Gelecek kuşaklara kalan dünyanın sınırlarını biraz da bu bekleyiş çizdi.",
-    "en": "To trace the Age of Ashes we look at the mended face of a wall in Drakvar, at months of empty pages in a merchant’s ledger in Equira. On the day the war ended in one place, people elsewhere were still waiting for the road home to open. That wait helped shape the world their children inherited."
+    "en": "When the war ended, redrawing borders was only one of the difficulties of living side by side again. As Drakvar reopened its passes and trade resumed along the roads of Equira, peoples who had known one another as enemies for centuries had to learn to trust each other again.",
+    "tr": "Savaşlar sona erdiğinde eski sınırların yeniden çizilmesi, bir arada yaşamanın güçlüklerinden yalnızca biriydi. Drakvar’da geçitler, Equira’da ticaret yolları yeniden açılırken yüzyıllardır birbirini düşman bilen halkların bir kez daha birbirlerine güvenmeleri gerekecekti."
   },
   "ages.final-balance": {
     "tr": "Son Terazi Çağı",
     "en": "Age of the Final Balance"
   },
   "ages.final-balance.0": {
-    "tr": "Savaşların ardından ayakta kalmış bir dünyanın neye ihtiyacı vardır? Bir evin yıkılan duvarını örmeye başlayanla o evin kurulduğu toprağın hâlâ çatlamakta olduğunu gören aynı cevabı vermeyebilir.",
-    "en": "What does a world that has survived a war need most? The person beginning to rebuild a wall and the one who can see that the ground beneath the house is still cracking may give very different answers."
+    "en": "As the kingdoms begin rebuilding their cities, Kira sees a world still out of balance. Once again she turns to destruction as a means of restoring it. A calamity the people of Avaris grew up hearing about in the creation epic threatens to return in their own lifetime.",
+    "tr": "Savaşın ardından krallıklar yıkılan şehirlerini onarmaya girişirken Kira, Avaris’in dengesinin hâlâ bozuk olduğunu görür. Bu dengeyi yeniden kurmak için bir kez daha yıkıma başvurmak ister. Halkların yaratılış destanında dinledikleri felaket, kendi ömürleri içinde yeniden yaşanabilecek bir tehlikeye dönüşür."
   },
   "ages.final-balance.1": {
-    "tr": "Kira, bozulan dengeyi yeniden kurmanın yolunu bir kez daha yıkımda arar. İlk yıkımı atalarının hikâyelerinden bilen insanlar için vaktiyle tanrıçaların arasında yaşanan o anlaşmazlık, kendi hayatlarına kadar gelir. Drakvarlı bir şövalyenin yolu tam burada, yedi krallığın geleceğiyle kesişir.",
-    "en": "Once again Kira looks to destruction as a way to restore the balance. For people who know the first devastation through their ancestors’ stories, an old quarrel among goddesses has come all the way to their door. Here the path of a knight from Drakvar crosses the future of the seven kingdoms."
+    "en": "It is then that a knight, one of Drakvar’s Chosen, sets out. In Oath of the Seventh you see the journey that will shape the future of all seven kingdoms through their eyes.",
+    "tr": "Drakvar’ın Seçilmişlerinden bir şövalye tam bu sırada yola çıkar. Yedi krallığın geleceğini etkileyecek o yolculuğu, Oath of the Seventh’te şövalyenin gözünden yaşarsın."
   },
   "ages.new-dawn": {
     "tr": "Yeni Şafak Çağı",
     "en": "Age of the New Dawn"
   },
   "ages.new-dawn.0": {
-    "tr": "Bir şövalyenin hikâyesini dinleyip de “Sonra ne oldu?” diye soranlara, Avaris’in yedi ayrı yerinde yedi ayrı cevap verilecektir. Birisi kimin eve döndüğünü merak eder. Bir başkası, eve dönenlerin orada ne bulduğunu.",
-    "en": "Ask what happened after the knight’s tale and in seven corners of Avaris you will hear seven different answers. One person wants to know who came home. Another wants to know what they found when they got there."
+    "en": "The Age of the New Dawn begins after the Drakvar knight’s journey. Historians open a new chapter here because the consequences of the choices made along the way will take years to emerge, and each kingdom will feel them differently.",
+    "tr": "Yeni Şafak Çağı, Drakvarlı şövalyenin yolculuğunun ardından başlar. Tarihçilerin burada yeni bir sayfa açmasının nedeni, o yolculuk sırasında alınan kararların sonuçlarının ancak sonraki yıllarda, krallıkların her birinde ayrı ayrı anlaşılacak olmasıdır."
   },
   "ages.new-dawn.1": {
-    "tr": "Yeni Şafak Çağı’yla birlikte sözü, o hikâyenin ardından yaşayacak olanlar da alır. Onların bir ömür boyunca hatırlayacağı bir sabah, bir başkasının destanında son satırın hemen ötesinde kalabilir.",
-    "en": "With the Age of the New Dawn, those who live on after the tale have their turn to speak. A morning they will remember all their lives may lie just beyond the last line of someone else’s epic."
+    "en": "The story now passes to those who witnessed the journey and to the generations born after them. What one person records as an eyewitness may be the very tale another hears at bedtime generations later.",
+    "tr": "Bu kez aynı günleri, yolculuğa tanıklık edenlerin ve onlardan sonra doğanların anlatılarından okuruz. Birinin kendi gözleriyle gördüğünü anlattığı olay, birkaç kuşak sonra bir başkasının çocukken dinlediği masala dönüşecektir."
   }
 });
 document.addEventListener("avaris:languagechange", ({detail:{language}}) => {

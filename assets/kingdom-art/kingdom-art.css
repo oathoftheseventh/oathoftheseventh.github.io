@@ -106,3 +106,75 @@ body[data-kingdom="veritasa"][data-section="faith"] figure.equira-reading-art > 
 body[data-kingdom="veritasa"][data-section="index"] .entries > .entry#land-people { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("veritasa-card-land-people.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
 body[data-kingdom="veritasa"][data-section="index"] .entries > .entry#culture { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("veritasa-card-culture.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
 body[data-kingdom="veritasa"][data-section="index"] .entries > .entry#academy { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("veritasa-card-academy.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="nymora"][data-section="index"] .entries > .entry#faith { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("nymora-card-faith.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="nymora"][data-section="index"] .entries > .entry#history { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("nymora-card-history.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="nymora"][data-section="index"] .entries > .entry#stories { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("nymora-card-stories.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="veritasa"][data-section="history"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("veritasa-history.webp") center center / cover no-repeat; }
+body[data-kingdom="veritasa"][data-section="history"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="veritasa"][data-section="stories"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("veritasa-stories.webp") center center / cover no-repeat; }
+body[data-kingdom="veritasa"][data-section="stories"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="veritasa"][data-section="index"] .entries > .entry#overview { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("veritasa-card-overview.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="veritasa"][data-section="index"] .entries > .entry :is(p,.eyebrow) { color: var(--ink); }
+body[data-kingdom="veritasa"][data-section="index"] .entries > .entry#faith { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("veritasa-card-faith.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="veritasa"][data-section="index"] .entries > .entry#history { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("veritasa-card-history.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="veritasa"][data-section="index"] .entries > .entry#stories { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("veritasa-card-stories.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="drakvar"][data-section="history"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("drakvar-history.webp") center center / cover no-repeat; }
+body[data-kingdom="drakvar"][data-section="history"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="drakvar"][data-section="stories"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("drakvar-stories.webp") center center / cover no-repeat; }
+body[data-kingdom="drakvar"][data-section="stories"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="drakvar"][data-section="index"] .entries > .entry#overview { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("drakvar-card-overview.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="drakvar"][data-section="index"] .entries > .entry :is(p,.eyebrow) { color: var(--ink); }
+body[data-kingdom="drakvar"][data-section="index"] .entries > .entry#faith { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("drakvar-card-faith.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="drakvar"][data-section="index"] .entries > .entry#history { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("drakvar-card-history.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="drakvar"][data-section="index"] .entries > .entry#stories { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("drakvar-card-stories.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="armonia"][data-section="history"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("armonia-history.webp") center center / cover no-repeat; }
+body[data-kingdom="armonia"][data-section="history"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="armonia"][data-section="stories"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("armonia-stories.webp") center center / cover no-repeat; }
+body[data-kingdom="armonia"][data-section="stories"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="armonia"][data-section="index"] .entries > .entry#overview { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("armonia-card-overview.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="armonia"][data-section="index"] .entries > .entry :is(p,.eyebrow) { color: var(--ink); }
+body[data-kingdom="armonia"][data-section="index"] .entries > .entry#faith { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("armonia-card-faith.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="armonia"][data-section="index"] .entries > .entry#history { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("armonia-card-history.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="armonia"][data-section="index"] .entries > .entry#stories { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("armonia-card-stories.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="ignivar"][data-section="history"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("ignivar-history.webp") center center / cover no-repeat; }
+body[data-kingdom="ignivar"][data-section="history"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="ignivar"][data-section="stories"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("ignivar-stories.webp") center center / cover no-repeat; }
+body[data-kingdom="ignivar"][data-section="stories"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="ignivar"][data-section="index"] .entries > .entry#overview { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("ignivar-card-overview.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="ignivar"][data-section="index"] .entries > .entry :is(p,.eyebrow) { color: var(--ink); }
+body[data-kingdom="ignivar"][data-section="index"] .entries > .entry#land-people { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("ignivar-card-land-people.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="ignivar"][data-section="index"] .entries > .entry#culture { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("ignivar-card-culture.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="ignivar"][data-section="index"] .entries > .entry#academy { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("ignivar-card-academy.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="ignivar"][data-section="index"] .entries > .entry#faith { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("ignivar-card-faith.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="ignivar"][data-section="index"] .entries > .entry#history { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("ignivar-card-history.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="ignivar"][data-section="index"] .entries > .entry#stories { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("ignivar-card-stories.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="serapha"][data-section="history"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("serapha-history.webp") center center / cover no-repeat; }
+body[data-kingdom="serapha"][data-section="history"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="serapha"][data-section="stories"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("serapha-stories.webp") center center / cover no-repeat; }
+body[data-kingdom="serapha"][data-section="stories"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry#overview { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("serapha-card-overview.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry :is(p,.eyebrow) { color: var(--ink); }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry#land-people { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("serapha-card-land-people.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry#culture { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("serapha-card-culture.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry#academy { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("serapha-card-academy.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry#faith { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("serapha-card-faith.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry#history { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("serapha-card-history.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry#stories { background: linear-gradient(90deg, rgba(11,9,7,.85), rgba(11,9,7,.58) 42%, rgba(11,9,7,.09)), url("serapha-card-stories.webp") center / cover no-repeat; text-shadow: 0 1px 4px #000; }
+body[data-kingdom="equira"][data-section="history"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("equira-history.webp") center center / cover no-repeat; }
+body[data-kingdom="equira"][data-section="history"] figure.equira-reading-art > img { display: none; }
+body[data-kingdom="equira"][data-section="stories"] figure.equira-reading-art { display: block !important; aspect-ratio: 2 / 1; background: url("equira-stories.webp") center center / cover no-repeat; }
+body[data-kingdom="equira"][data-section="stories"] figure.equira-reading-art > img { display: none; }
+
+/* Keep off-centre subjects within the narrower mobile crop. */
+body[data-kingdom="drakvar"][data-section="index"] .visual { background-position: 60% 44%; }
+body[data-kingdom="serapha"][data-section="index"] .visual { background-position: 42% 34%; }
+body[data-kingdom="ignivar"][data-section="index"] .visual { background-position: 58% 29%; }
+body[data-kingdom="veritasa"][data-section="index"] .visual { background-position: 48% 36%; }
+body[data-kingdom="armonia"][data-section="index"] .visual { background-position: 55% 42%; }
+body[data-kingdom="serapha"][data-section="overview"] figure.equira-reading-art { background-position: left center; }
+body[data-kingdom="drakvar"][data-section="overview"] figure.equira-reading-art { background-position: 32% center; }
+body[data-kingdom="armonia"][data-section="overview"] figure.equira-reading-art { background-position: 69% center; }
+body[data-kingdom="nymora"][data-section="index"] .entries > .entry#stories { background-position: center, 79% center; }
+body[data-kingdom="serapha"][data-section="index"] .entries > .entry#culture { background-position: center, 75% center; }
+body[data-kingdom="drakvar"][data-section="index"] .entries > .entry#academy { background-position: center, 72% center; }
+body[data-kingdom="armonia"][data-section="index"] .entries > .entry#faith { background-position: center, 65% center; }
